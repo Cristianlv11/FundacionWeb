@@ -2,8 +2,8 @@
 // Sección del Comedor Solidario con el video de Sandra Vivi.
 // Se incluye en la portada y en «Apadrina un niño». $comedor_bg permite cambiar el fondo por página.
 $comedor_bg = $comedor_bg ?? '#ffffff';
-$comedor_apadrinar_url = $comedor_apadrinar_url ?? 'apadrinar';
-$comedor_wa = 'https://wa.me/573162522445?text=' . urlencode('¡Hola Fundación ADN de Amor! Vi el video del Comedor Solidario y quiero apoyar. ¿Cómo puedo ayudar?');
+$comedor_apadrinar_url = $comedor_apadrinar_url ?? 'comedor-solidario';
+$comedor_wa = 'https://wa.me/573162522445?text=Hola,%20quiero%20ayudar%20al%20Comedor%20Solidario%20de%20La%20Huesera%20y%20Santa%20Elena';
 ?>
 <style>
     .comedor-section { background: <?= htmlspecialchars($comedor_bg) ?>; padding: 5rem 0; }
@@ -49,17 +49,17 @@ $comedor_wa = 'https://wa.me/573162522445?text=' . urlencode('¡Hola Fundación 
             </div>
             <div class="comedor-text">
                 <div class="comedor-badge"><i class="fas fa-utensils"></i> Comedor Solidario</div>
-                <h2>Un plato caliente y un lugar donde los <span>reciben con cariño</span></h2>
+                <h2>Un plato de comida, una mano amiga y un lugar donde <span>nadie se siente solo</span></h2>
                 <div class="comedor-place"><i class="fas fa-location-dot"></i> Sectores La Huesera y Santa Elena · Santa Rosa de Cabal</div>
-                <p>En nuestro comedor comunitario preparamos y servimos almuerzos para los niños y las familias del sector. Mira el video y conoce cómo funciona, quiénes lo hacen posible y por qué necesitamos tu ayuda para mantenerlo abierto.</p>
+                <p>Allí 52 personas, unos 20 niños y más de 30 adultos mayores, encuentran algo más que comida: cariño, compañía y esperanza. Para que el comedor siga abierto buscamos padrinos y financiación.</p>
                 <ul class="comedor-help">
-                    <li><i class="fas fa-hand-holding-heart"></i> <span><strong>Hazte padrino o madrina</strong> y acompaña a un niño de forma constante.</span></li>
-                    <li><i class="fas fa-bowl-food"></i> <span><strong>Dona alimentos o recursos</strong> para la cocina del comedor.</span></li>
-                    <li><i class="fas fa-building"></i> <span><strong>Financia el proyecto</strong> desde tu empresa u organización.</span></li>
+                    <li><i class="fas fa-calendar-check"></i> <span><strong>Apadrina un mes</strong> o las semanas que tú elijas.</span></li>
+                    <li><i class="fas fa-bowl-food"></i> <span><strong>Apadrina un plato</strong> para un niño o un adulto mayor.</span></li>
+                    <li><i class="fas fa-basket-shopping"></i> <span><strong>Dona alimentos o recursos</strong>: mercado, utensilios o dinero.</span></li>
                 </ul>
                 <div class="comedor-actions">
-                    <a href="<?= htmlspecialchars($comedor_apadrinar_url) ?>" class="btn btn-primary"><i class="fas fa-heart"></i> Quiero apadrinar</a>
-                    <a href="<?= htmlspecialchars($comedor_wa) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-wa"><i class="fab fa-whatsapp"></i> Quiero apoyar el comedor</a>
+                    <a href="<?= htmlspecialchars($comedor_apadrinar_url) ?>" class="btn btn-primary"><i class="fas fa-heart"></i> Conoce el proyecto</a>
+                    <a href="<?= htmlspecialchars($comedor_wa) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-wa"><i class="fab fa-whatsapp"></i> Quiero ayudar</a>
                 </div>
             </div>
         </div>

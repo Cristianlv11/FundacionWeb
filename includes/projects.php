@@ -1,0 +1,52 @@
+<?php
+// Proyectos Activos: tabla, datos iniciales y etiquetas de estado.
+// El estado de cada proyecto se cambia desde admin/proyectos.php.
+
+const PROJECT_STATUSES = [
+    'en_curso'     => ['label' => 'En curso',     'color' => '#16a34a'],
+    'proximamente' => ['label' => 'Próximamente', 'color' => '#ea580c'],
+    'finalizado'   => ['label' => 'Finalizado',   'color' => '#6b7280'],
+];
+
+function ensure_projects_table(PDO $pdo): void
+{
+    $pdo->exec("CREATE TABLE IF NOT EXISTS projects (
+        id INT AUTO_INCREMENT PRIMARY KEY,
+        name VARCHAR(160) NOT NULL,
+        place VARCHAR(160) NOT NULL DEFAULT '',
+        highlight VARCHAR(255) NOT NULL DEFAULT '',
+        url VARCHAR(255) NOT NULL DEFAULT '',
+        image VARCHAR(255) NOT NULL DEFAULT '',
+        status VARCHAR(20) NOT NULL DEFAULT 'en_curso',
+        sort_order INT NOT NULL DEFAULT 0,
+        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+
+    if ((int)$pdo->query("SELECT COUNT(*) FROM projects")->fetchColumn() === 0) {
+        $ins = $pdo->prepare("INSERT INTO projects (name, place, highlight, url, image, status, sort_order) VALUES (?, ?, ?, ?, ?, ?, ?)");
+        $ins->execute(['Comedor Solidario La Huesera y Santa Elena', 'Santa Rosa de Cabal, Risaralda',
+            '52 personas · unos 20 niños · más de 30 adultos mayores', 'comedor-solidario',
+            'uploads/proyectos/comedor-4106.jpg', 'en_curso', 1]);
+        $ins->execute(['Campaña de Navidad 2026', 'Santa Rosa de Cabal, Risaralda',
+            'Muy pronto te contamos cómo llevar alegría a los niños esta Navidad', 'campana-navidad',
+            'FOTOS BANNERS/FOTO BANNER NAVIDADES SELECCION.png', 'proximamente', 2]);
+    }
+}
+
+/** Proyectos ordenados: en curso y próximos primero; los finalizados siempre al final. */
+function get_projects(PDO $pdo): array
+{
+    try {
+        ensure_projects_table($pdo);
+        return $pdo->query("SELECT * FROM projects
+            ORDER BY CASE status WHEN 'finalizado' THEN 1 ELSE 0 END, sort_order ASC, id ASC")
+            ->fetchAll(PDO::FETCH_ASSOC);
+    } catch (Exception $e) {
+        return [];
+    }
+}
+
+function project_status(string $status): array
+{
+    return PROJECT_STATUSES[$status] ?? PROJECT_STATUSES['en_curso'];
+}

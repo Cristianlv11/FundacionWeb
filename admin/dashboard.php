@@ -266,6 +266,7 @@ foreach ($pages as $p => $sections) {
                 <a href="eventos.php" class="page-tab" style="text-decoration:none; color: var(--text-muted);">
                     <i class="fas fa-calendar-alt"></i> Charlas y Eventos
                 </a>
+                <a href="proyectos.php" class="page-tab"><i class="fas fa-hands-holding-child"></i> Proyectos</a>
                 <a href="mensajes.php" class="page-tab" style="text-decoration:none; color: var(--text-muted);">
                     <i class="fas fa-inbox"></i> Formularios Recibidos
                 </a>

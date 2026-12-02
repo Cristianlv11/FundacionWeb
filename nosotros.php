@@ -98,6 +98,18 @@ require 'includes/db.php';
 
                 <div class="dropdown">
                     <button class="dropbtn">
+                        <i class="fas fa-hands-holding-child nav-icon"></i>
+                        <span class="nav-text">Proyectos Activos <i class="fas fa-chevron-down dropdown-icon"></i></span>
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="comedor-solidario">Comedor Solidario La Huesera y Santa Elena</a>
+                        <a href="campana-navidad">Campaña de Navidad 2026</a>
+                        <a href="proyectos-activos">Ver todos los proyectos</a>
+                    </div>
+                </div>
+
+                <div class="dropdown">
+                    <button class="dropbtn">
                         <i class="fas fa-hand-holding-heart nav-icon"></i>
                         <span class="nav-text">Qué Puedes Hacer <i class="fas fa-chevron-down dropdown-icon"></i></span>
                     </button>
@@ -107,13 +119,10 @@ require 'includes/db.php';
                         <a href="empresas">Empresas y Aliados</a>
                         <a href="practicas">Prácticas Profesionales</a>
                         <a href="voluntariado">Ser Voluntario</a>
+                        <a href="tienda">Tienda Solidaria</a>
                     </div>
                 </div>
 
-                <a href="tienda" style="font-weight: 600; color: var(--text-dark); text-decoration: none;">
-                    <i class="fas fa-shopping-bag nav-icon"></i>
-                    <span class="nav-text">Tienda Solidaria</span>
-                </a>
 
                 <a href="servicios" style="font-weight: 600; color: var(--text-dark); text-decoration: none;">
                     <i class="fas fa-laptop-code nav-icon"></i>

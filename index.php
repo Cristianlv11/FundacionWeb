@@ -97,6 +97,18 @@
 
                 <div class="dropdown">
                     <button class="dropbtn">
+                        <i class="fas fa-hands-holding-child nav-icon"></i>
+                        <span class="nav-text">Proyectos Activos <i class="fas fa-chevron-down dropdown-icon"></i></span>
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="comedor-solidario">Comedor Solidario La Huesera y Santa Elena</a>
+                        <a href="campana-navidad">Campaña de Navidad 2026</a>
+                        <a href="proyectos-activos">Ver todos los proyectos</a>
+                    </div>
+                </div>
+
+                <div class="dropdown">
+                    <button class="dropbtn">
                         <i class="fas fa-hand-holding-heart nav-icon"></i>
                         <span class="nav-text">Qué Puedes Hacer <i class="fas fa-chevron-down dropdown-icon"></i></span>
                     </button>
@@ -106,13 +118,10 @@
                         <a href="empresas">Empresas y Aliados</a>
                         <a href="practicas">Prácticas Profesionales</a>
                         <a href="voluntariado">Ser Voluntario</a>
+                        <a href="tienda">Tienda Solidaria</a>
                     </div>
                 </div>
 
-                <a href="tienda" style="font-weight: 600; color: var(--text-dark); text-decoration: none;">
-                    <i class="fas fa-shopping-bag nav-icon"></i>
-                    <span class="nav-text">Tienda Solidaria</span>
-                </a>
 
                 <a href="servicios" style="font-weight: 600; color: var(--text-dark); text-decoration: none;">
                     <i class="fas fa-laptop-code nav-icon"></i>
@@ -139,7 +148,8 @@
                     <h1><?= htmlspecialchars(get_site_content($pdo, 'hero_slide1_title', 'Abre Caminos de Esperanza')) ?></h1>
                     <p><?= htmlspecialchars(get_site_content($pdo, 'hero_slide1_desc', 'Cada apadrinamiento contribuye al desarrollo de un niño y su familia, generando oportunidades de crecimiento y bienestar.')) ?></p>
                     <div class="hero-buttons">
-                        <a href="<?= htmlspecialchars(get_site_content($pdo, 'hero_slide1_btn1_url', 'apadrinar')) ?>" class="btn btn-primary btn-large"><?= htmlspecialchars(get_site_content($pdo, 'hero_slide1_btn1_text', 'Apadrina Hoy')) ?></a>
+                        <?php $apadrina_url = get_site_content($pdo, 'hero_slide1_btn1_url', 'proyectos-activos'); if (in_array($apadrina_url, ['apadrinar', 'apadrinar.php', '#apadrinar'], true)) { $apadrina_url = 'proyectos-activos'; } ?>
+                        <a href="<?= htmlspecialchars($apadrina_url) ?>" class="btn btn-primary btn-large"><?= htmlspecialchars(get_site_content($pdo, 'hero_slide1_btn1_text', 'Apadrina Hoy')) ?></a>
                         <a href="<?= htmlspecialchars(get_site_content($pdo, 'hero_slide1_btn2_url', '#donar')) ?>" class="btn btn-outline btn-large"><?= htmlspecialchars(get_site_content($pdo, 'hero_slide1_btn2_text', 'Dona por una Causa')) ?></a>
                     </div>
                 </div>
@@ -160,6 +170,8 @@
             <button id="next-slide"><i class="fas fa-chevron-right"></i></button>
         </div>
     </section>
+
+    <?php include 'includes/comedor-video.php'; ?>
 
     <!-- Sobre Nosotros Preview -->
     <section class="section bg-light text-center" style="padding: 4rem 0;">
