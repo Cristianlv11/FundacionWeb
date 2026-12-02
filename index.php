@@ -161,6 +161,8 @@
         </div>
     </section>
 
+    <?php include 'includes/comedor-video.php'; ?>
+
     <!-- Sobre Nosotros Preview -->
     <section class="section bg-light text-center" style="padding: 4rem 0;">
         <div class="container">

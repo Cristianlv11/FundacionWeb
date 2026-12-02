@@ -197,6 +197,8 @@
         </div>
     </section>
 
+    <?php $comedor_bg = '#fff7f7'; $comedor_apadrinar_url = '#contacto-apadrinar'; include 'includes/comedor-video.php'; ?>
+
     <!-- Modalidades Section -->
     <section class="section bg-light">
         <div class="container">
