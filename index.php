@@ -173,6 +173,14 @@
 
     <?php include 'includes/comedor-video.php'; ?>
 
+    <!-- Videos del CDT -->
+    <section class="section bg-light" id="clases-cdt" style="padding: 1rem 0 4.5rem 0;">
+        <div class="container">
+            <?php $cdt_videos_link = true; include 'includes/cdt-videos.php'; ?>
+        </div>
+    </section>
+
+
     <!-- Sobre Nosotros Preview -->
     <section class="section bg-light text-center" style="padding: 4rem 0;">
         <div class="container">
