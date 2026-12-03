@@ -81,6 +81,15 @@ function ensure_projects_table(PDO $pdo): void
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_dona_talento_2026_12']);
     }
 
+    $chk->execute(['proyectos_talento_video_2026_12']);
+    if ((int)$chk->fetchColumn() === 0) {
+        $vids = json_encode([
+            ['src' => 'uploads/videos/dona-talento-lidia.mp4', 'poster' => 'uploads/videos/dona-talento-lidia.jpg', 'title' => 'Lidia dona su talento: Taller Spa Facial'],
+        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        $pdo->prepare("UPDATE projects SET videos = ? WHERE url = 'voluntariado' AND name = 'Dona tu Talento'")->execute([$vids]);
+        $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_talento_video_2026_12']);
+    }
+
     // Fotos actuales de las tarjetas (sin desenfoque, decidido el 3/12/2026). Solo cambia las que siguen con una foto anterior.
     $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/navidad-card-v2.jpg' WHERE image IN ('FOTOS BANNERS/FOTO BANNER NAVIDADES SELECCION.png', 'uploads/proyectos/navidad-card.jpg')");
     $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/comedor-portada-v2.jpg' WHERE image IN ('uploads/proyectos/comedor-4106.jpg', 'uploads/proyectos/comedor-card.jpg', 'uploads/proyectos/comedor-portada.jpg')");
