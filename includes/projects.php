@@ -111,6 +111,14 @@ function ensure_projects_table(PDO $pdo): void
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_navidad_video_2026_12']);
     }
 
+    $chk->execute(['proyectos_navidad_texto_2026_12']);
+    if ((int)$chk->fetchColumn() === 0) {
+        $pdo->prepare("UPDATE projects SET place = ?, highlight = ? WHERE url = 'campana-navidad'")
+            ->execute(['La Huesera y Guacas (Santa Rosa de Cabal) · Gingarabá (Chocó)',
+                'Queremos bendecir a 25 niños de zonas vulnerables: que ninguno se quede sin su sorpresa de Navidad.']);
+        $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_navidad_texto_2026_12']);
+    }
+
     // Fotos actuales de las tarjetas (sin desenfoque, decidido el 3/12/2026). Solo cambia las que siguen con una foto anterior.
     $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/navidad-card-v2.jpg' WHERE image IN ('FOTOS BANNERS/FOTO BANNER NAVIDADES SELECCION.png', 'uploads/proyectos/navidad-card.jpg')");
     $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/comedor-portada-v2.jpg' WHERE image IN ('uploads/proyectos/comedor-4106.jpg', 'uploads/proyectos/comedor-card.jpg', 'uploads/proyectos/comedor-portada.jpg')");

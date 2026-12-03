@@ -6,12 +6,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Campaña de Navidad 2026 | Fundación ADN de Amor</title>
-    <meta name="description" content="Campaña de Navidad 2026 de la Fundación ADN de Amor: regala una sonrisa y apadrina un regalo para un niño. Que ningún niño se quede sin su regalo.">
+    <meta name="description" content="Campaña de Navidad 2026: queremos bendecir a 25 niños de La Huesera y Guacas (Santa Rosa de Cabal) y Gingarabá (Chocó). Apadrina un regalo, dona o comparte.">
     <link rel="canonical" href="https://fundacionadndeamor.org/campana-navidad">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://fundacionadndeamor.org/campana-navidad">
     <meta property="og:title" content="Campaña de Navidad 2026 | Fundación ADN de Amor">
-    <meta property="og:description" content="Campaña de Navidad 2026 de la Fundación ADN de Amor: regala una sonrisa y apadrina un regalo para un niño. Que ningún niño se quede sin su regalo.">
+    <meta property="og:description" content="Campaña de Navidad 2026: queremos bendecir a 25 niños de La Huesera y Guacas (Santa Rosa de Cabal) y Gingarabá (Chocó). Apadrina un regalo, dona o comparte.">
     <meta property="og:image" content="https://fundacionadndeamor.org/uploads/videos/navidad-2026.jpg">
 
     <!-- Favicon -->
@@ -127,18 +127,27 @@
     </header>
 
     <?php $pj_wa = 'https://wa.me/573162522445?text=Hola,%20quiero%20apadrinar%20la%20Campa%C3%B1a%20de%20Navidad%202026'; ?>
+    <style>
+        .nv-places { list-style: none; padding: 0; margin: 1rem 0 1.4rem 0; display: grid; gap: 0.6rem; }
+        .nv-places li { display: flex; gap: 0.7rem; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 0.8rem 1rem; color: var(--secondary); font-weight: 600; }
+        .nv-places li i { color: var(--primary); }
+        .nv-places li span { color: #64748b; font-weight: 500; }
+    </style>
+
+    <!-- 1. Título -->
     <section class="pj-hero">
         <div class="container">
             <div class="pj-badge"><i class="fas fa-gift"></i> Campaña de Navidad 2026</div>
             <h1>Regala una sonrisa esta Navidad</h1>
-            <p class="pj-sub">Apadrina un regalo para un niño de la Fundación ADN de Amor. Que ningún niño se quede sin su regalo.</p>
+            <p class="pj-sub">Esta Navidad queremos bendecir a <strong>25 niños</strong> que viven en zonas vulnerables.</p>
             <div class="pj-actions">
-                <a href="<?= htmlspecialchars($pj_wa) ?>" class="btn btn-primary" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> Quiero apadrinar un regalo</a>
-                <a href="proyectos-activos" class="btn btn-pj-outline"><i class="fas fa-arrow-left"></i> Ver todos los proyectos</a>
+                <a href="<?= htmlspecialchars($pj_wa) ?>" class="btn btn-primary" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> Quiero apadrinar</a>
+                <a href="#como-ayudar" class="btn btn-pj-outline"><i class="fas fa-hand-holding-heart"></i> Cómo puedo ayudar</a>
             </div>
         </div>
     </section>
 
+    <!-- 2. Video, dónde estamos y a quiénes ayudamos -->
     <section class="pj-section alt">
         <div class="container">
             <div class="pj-media">
@@ -148,13 +157,43 @@
                     </video>
                 </div>
                 <div>
-                    <h2><i class="fas fa-gift"></i>Apadrina un regalo</h2>
-                    <p>Esta Navidad queremos que cada niño y niña de la Fundación ADN de Amor reciba un regalo y sienta que alguien pensó en él.</p>
-                    <p><strong>Que ningún niño se quede sin su regalo.</strong> Escríbenos por WhatsApp y te contamos cómo apadrinar el regalo de un niño.</p>
-                    <div class="pj-actions" style="justify-content: flex-start; margin-top: 1.4rem;">
-                        <a href="<?= htmlspecialchars($pj_wa) ?>" class="btn btn-primary" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp 316 252 2445</a>
-                    </div>
+                    <h2><i class="fas fa-location-dot"></i>25 niños, tres comunidades</h2>
+                    <ul class="nv-places">
+                        <li><i class="fas fa-location-dot"></i> Sector La Huesera <span>· Santa Rosa de Cabal (Risaralda)</span></li>
+                        <li><i class="fas fa-location-dot"></i> Sector Guacas <span>· Santa Rosa de Cabal (Risaralda)</span></li>
+                        <li><i class="fas fa-location-dot"></i> Gingarabá <span>· Chocó</span></li>
+                    </ul>
+                    <p>Para muchos de ellos, un regalo es mucho más que un juguete: es saber que alguien pensó en ellos. Con tu ayuda, <strong>ningún niño se quedará sin su sorpresa de Navidad.</strong></p>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Cómo puedes ayudar -->
+    <section class="pj-section" id="como-ayudar">
+        <div class="container">
+            <h2 class="pj-center"><i class="fas fa-hands-helping"></i>Cómo puedes ayudar</h2>
+            <div class="pj-help">
+                <div class="pj-help-card"><i class="fas fa-gift"></i><h3>Apadrina un regalo</h3><p>Elige a un niño y hazle llegar su regalo de Navidad.</p></div>
+                <div class="pj-help-card"><i class="fas fa-hand-holding-dollar"></i><h3>Dona</h3><p>Tu aporte nos ayuda a completar los regalos de los 25 niños.</p></div>
+                <div class="pj-help-card"><i class="fas fa-share-nodes"></i><h3>Comparte</h3><p>Difunde la campaña; alguien en tu red puede ser el próximo padrino.</p></div>
+            </div>
+            <div class="pj-actions" style="margin-top: 2rem;">
+                <a href="<?= htmlspecialchars($pj_wa) ?>" class="btn btn-primary" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> Quiero apadrinar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Contacto -->
+    <section class="pj-section alt">
+        <div class="container">
+            <div class="pj-contact">
+                <div>
+                    <h2>Fundación ADN de Amor</h2>
+                    <p>Web: fundacionadndeamor.org</p>
+                    <p>WhatsApp: +57 316 252 2445</p>
+                </div>
+                <a class="pj-wa" href="<?= htmlspecialchars($pj_wa) ?>" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> Quiero apadrinar</a>
             </div>
         </div>
     </section>
