@@ -207,7 +207,6 @@
             <div class="pj-help">
                 <div class="pj-help-card"><i class="fas fa-calendar-check"></i><h3>Apadrina un mes del comedor</h3><p>Cubre el mantenimiento del comedor durante un mes completo: alimentos, gas y todo lo necesario para que las 52 personas tengan su plato cada día de servicio.</p></div>
                 <div class="pj-help-card"><i class="fas fa-calendar-week"></i><h3>Apadrina una o varias semanas</h3><p>Si prefieres, puedes apadrinar el comedor por semanas. Tú eliges cuántas: cada semana cuenta.</p></div>
-                <div class="pj-help-card"><i class="fas fa-bowl-food"></i><h3>Apadrina un plato</h3><p>Con tu aporte aseguras la comida de un niño o de un adulto mayor.</p></div>
                 <div class="pj-help-card"><i class="fas fa-basket-shopping"></i><h3>Dona alimentos o recursos</h3><p>Mercado, utensilios de cocina o dinero: todo suma.</p></div>
                 <div class="pj-help-card"><i class="fas fa-share-nodes"></i><h3>Comparte este video</h3><p>Difundirlo también es ayudar. Alguien en tu red puede ser el próximo padrino.</p></div>
             </div>

@@ -54,7 +54,6 @@ $comedor_wa = 'https://wa.me/573162522445?text=Hola,%20quiero%20ayudar%20al%20Co
                 <p>Allí 52 personas, unos 20 niños y más de 30 adultos mayores, encuentran algo más que comida: cariño, compañía y esperanza. Para que el comedor siga abierto buscamos padrinos y financiación.</p>
                 <ul class="comedor-help">
                     <li><i class="fas fa-calendar-check"></i> <span><strong>Apadrina un mes</strong> o las semanas que tú elijas.</span></li>
-                    <li><i class="fas fa-bowl-food"></i> <span><strong>Apadrina un plato</strong> para un niño o un adulto mayor.</span></li>
                     <li><i class="fas fa-basket-shopping"></i> <span><strong>Dona alimentos o recursos</strong>: mercado, utensilios o dinero.</span></li>
                 </ul>
                 <div class="comedor-actions">
