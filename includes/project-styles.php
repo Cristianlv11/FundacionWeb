@@ -28,6 +28,9 @@
     .pj-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 6px 18px -10px rgba(0, 16, 62, 0.15); transition: transform 0.25s ease, box-shadow 0.25s ease; }
     .pj-card:hover { transform: translateY(-5px); box-shadow: 0 18px 32px -14px rgba(0, 16, 62, 0.25); }
     .pj-card.is-done { opacity: 0.85; }
+    a.pj-card-img { display: block; }
+    .pj-card-title { color: inherit; text-decoration: none; }
+    .pj-card-title:hover, .pj-card-title:focus-visible { color: var(--primary); }
     .pj-card-img { position: relative; aspect-ratio: 4 / 3; background: #e2e8f0; overflow: hidden; }
     .pj-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .pj-card.is-done .pj-card-img img { filter: grayscale(0.6); }

@@ -145,14 +145,14 @@
                     $url = $p['url'] ?: '#';
                     ?>
                     <article class="pj-card<?= $done ? ' is-done' : '' ?>">
-                        <div class="pj-card-img">
+                        <a class="pj-card-img" href="<?= htmlspecialchars($url) ?>" aria-label="Ver proyecto: <?= htmlspecialchars($p['name']) ?>">
                             <?php if (!empty($p['image'])): ?>
                                 <img src="<?= htmlspecialchars($p['image']) ?>" alt="<?= htmlspecialchars($p['name']) ?>" loading="lazy" decoding="async">
                             <?php endif; ?>
                             <span class="pj-status" style="background: <?= $st['color'] ?>;"><?= htmlspecialchars($st['label']) ?></span>
-                        </div>
+                        </a>
                         <div class="pj-card-body">
-                            <h3><?= htmlspecialchars($p['name']) ?></h3>
+                            <h3><a class="pj-card-title" href="<?= htmlspecialchars($url) ?>"><?= htmlspecialchars($p['name']) ?></a></h3>
                             <?php if (!empty($p['place'])): ?>
                                 <div class="pj-place"><i class="fas fa-location-dot"></i> <?= htmlspecialchars($p['place']) ?></div>
                             <?php endif; ?>
