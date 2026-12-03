@@ -316,7 +316,7 @@ try {
                     <p style="margin-top: 1.5rem;"><?= htmlspecialchars(get_site_content($pdo, 'prog_que_p2', 'Cada acción se guía por principios cristianos de amor, fe, esperanza y servicio, buscando sembrar valores, brindar oportunidades y fortalecer comunidades humanas y solidarias.')) ?></p>
                 </div>
                 <div class="split-image organic-img-2">
-                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_que_img', 'FOTOS BANNERS/CDT_talentos_completo_ninos.png')) ?>?v=4" loading="lazy" decoding="async" alt="Labor de la Fundación">
+                    <img src="FOTOS BANNERS/que_hacemos_mercados.jpg" loading="lazy" decoding="async" alt="Labor de la Fundación">
                 </div>
             </div>
         </div>
@@ -659,7 +659,7 @@ try {
                 </div>
                 <div class="split-image">
                     <div class="organic-img-2">
-                        <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_esp_img', 'FOTOS BANNERS/FOTO BANNER NAVIDADES SELECCION.png')) ?>" loading="lazy" decoding="async" alt="Programa Esperanza y Navidades">
+                        <img src="FOTOS BANNERS/programa_esperanza_comida.jpg" loading="lazy" decoding="async" alt="Programa Esperanza y Navidades">
                     </div>
                 </div>
             </div>
@@ -686,7 +686,7 @@ try {
                 </div>
                 <div class="split-image">
                     <div style="display: flex; flex-direction: column; gap: 1rem;">
-                        <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_choco_img', 'FOTOS BANNERS/mision_choco_ninos_limpio.png')) ?>" loading="lazy" decoding="async" alt="Misión Chocó"
+                        <img src="FOTOS BANNERS/mision_choco_ninos_real.jpg" loading="lazy" decoding="async" alt="Misión Chocó"
                             style="border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
                     </div>
                 </div>
