@@ -1157,3 +1157,44 @@ img {
         font-size: 0.88rem;
     }
 }
+/* ==========================================================================
+   Portátiles y pantallas con el texto de Windows al 125-150 % (3/12/2026)
+   En esos equipos el navegador ve una ventana de ~900-1366 px de ancho o
+   ~600-760 px de alto, y la web se veía "con zoom". Aquí se reduce la escala
+   general sin tocar el celular (<= 768 px) ni las pantallas grandes.
+   ========================================================================== */
+@media (min-width: 769px) and (max-width: 1366px), (min-width: 769px) and (max-height: 760px) {
+    html { font-size: 14px; }
+
+    .logo img { height: 62px; }
+    .navbar { padding: 0.15rem 0; }
+    .nav-links { gap: 1.1rem; }
+    .nav-links a,
+    .dropdown .dropbtn { font-size: 14px; }
+    .nav-icon { font-size: 1.15rem !important; }
+    .nav-links>a:not(.btn),
+    .dropdown .dropbtn { gap: 0.15rem; padding: 0.35rem 0 !important; }
+    .nav-links .btn { padding: 0.6rem 1.2rem; }
+
+    .hero-content h1,
+    .hero-content h2 { font-size: 2.6rem; }
+    .hero-content p { font-size: 1.05rem; }
+    .section { padding: 4.5rem 0; }
+    .section-header { margin-bottom: 2.8rem; }
+    .section-header h2 { font-size: 2.1rem; }
+
+    .whatsapp-float { bottom: 18px; right: 18px; padding: 6px 14px 6px 8px; gap: 8px; }
+    .whatsapp-float .whatsapp-icon-box { transform: scale(0.85); }
+    .whatsapp-float .whatsapp-label { font-size: 0.65rem; }
+    .whatsapp-float .whatsapp-number { font-size: 0.85rem; }
+}
+
+/* Pantallas estrechas de portátil: el menú completo apenas cabe; se ocultan los íconos
+   para que cada opción quede en una sola línea. */
+@media (min-width: 769px) and (max-width: 1100px) {
+    .nav-links { gap: 0.9rem; }
+    .nav-icon { display: none; }
+    .nav-links a,
+    .dropdown .dropbtn { font-size: 13.5px; }
+    .logo img { height: 54px; }
+}
