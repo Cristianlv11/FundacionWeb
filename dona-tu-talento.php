@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://fundacionadndeamor.org/dona-tu-talento">
     <meta property="og:title" content="Dona tu Talento: Talento que Transforma | Fundación ADN de Amor">
     <meta property="og:description" content="Dona lo que sabes hacer y cambia vidas. Con Talento que Transforma, personas como tú regalan talleres, clases o actividades, y lo recaudado apoya la obra social de la Fundación ADN de Amor.">
-    <meta property="og:image" content="https://fundacionadndeamor.org/uploads/videos/dona-talento-leidy.jpg">
+    <meta property="og:image" content="https://fundacionadndeamor.org/uploads/proyectos/dona-talento-portada.jpg">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="LOGO%20Y%20VISUAL%20WEB%20BOTONES/logo%20ADN_de_Amor_color_cuadrado.png">

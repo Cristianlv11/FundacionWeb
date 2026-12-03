@@ -77,7 +77,7 @@ function ensure_projects_table(PDO $pdo): void
         $pdo->prepare("INSERT INTO projects (name, place, highlight, url, image, status, sort_order, cta) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
             ->execute(['Dona tu Talento', 'Santa Rosa de Cabal, Risaralda',
                 '¿Sabes música, arte, idiomas, deporte o un oficio? Regala unas horas y enséñale a los niños del CDT lo que sabes.',
-                'dona-tu-talento', 'uploads/proyectos/dona-talento.jpg', 'en_curso', 3, 'Quiero donar mi talento']);
+                'dona-tu-talento', 'uploads/proyectos/dona-talento-portada.jpg', 'en_curso', 3, 'Quiero donar mi talento']);
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_dona_talento_2026_12']);
     }
 
@@ -129,6 +129,12 @@ function ensure_projects_table(PDO $pdo): void
     if ((int)$chk->fetchColumn() === 0) {
         $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/cdt-portada.jpg' WHERE url = 'programas#cdt'");
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_cdt_portada_2026_12']);
+    }
+
+    $chk->execute(['proyectos_talento_portada_2026_12']);
+    if ((int)$chk->fetchColumn() === 0) {
+        $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/dona-talento-portada.jpg' WHERE url = 'dona-tu-talento'");
+        $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_talento_portada_2026_12']);
     }
 
     // Fotos actuales de las tarjetas (sin desenfoque, decidido el 3/12/2026). Solo cambia las que siguen con una foto anterior.
