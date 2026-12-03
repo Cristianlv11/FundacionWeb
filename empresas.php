@@ -331,7 +331,7 @@
                     </div>
                     <div class="split-image">
                         <div class="organic-img-2">
-                            <img src="FOTOS BANNERS/foto leo chicos mejorada ia.png" alt="Empresas con propósito" loading="lazy" decoding="async">
+                            <img src="FOTOS BANNERS/aliados_entrega_regalos.jpg" alt="Entrega de regalos a niños de la comunidad" loading="lazy" decoding="async">
                         </div>
                     </div>
                 </div>
