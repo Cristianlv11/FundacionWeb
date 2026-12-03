@@ -331,7 +331,7 @@
                     </div>
                     <div class="split-image">
                         <div class="organic-img-2">
-                            <img src="FOTOS BANNERS/aliados_entrega_regalos.jpg" alt="Entrega de regalos a niños de la comunidad" loading="lazy" decoding="async">
+                            <img src="FOTOS BANNERS/aliados_entrega_regalos.jpg" style="object-position: 22% center;" alt="Entrega de regalos a niños de la comunidad" loading="lazy" decoding="async">
                         </div>
                     </div>
                 </div>
