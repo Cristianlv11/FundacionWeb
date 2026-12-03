@@ -217,7 +217,6 @@ try {
                         <a href="#esperanza">Programa Esperanza</a>
                         <a href="#choco">Misión Chocó</a>
                         <a href="#linea">Línea de Ayuda ADN</a>
-                        <a href="memorias">Memorias de Nuestra Labor</a>
                     </div>
                 </div>
 

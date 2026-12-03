@@ -77,7 +77,6 @@
                         <a href="programas#esperanza">Programa Esperanza</a>
                         <a href="programas#choco">Misión Chocó</a>
                         <a href="programas#linea">Línea de Ayuda ADN</a>
-                        <a href="memorias">Memorias de Nuestra Labor</a>
                     </div>
                 </div>
 

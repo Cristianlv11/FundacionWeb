@@ -1,3 +1,8 @@
+<?php
+// Página oculta por pedido (3/12/2026): redirige a Quiénes Somos. Para volver a mostrarla, poner $memorias_oculta = false y restaurar los enlaces del menú.
+$memorias_oculta = true;
+if ($memorias_oculta) { header('Location: /nosotros', true, 302); exit; }
+?>
 <?php require_once 'includes/db.php'; ?>
 <!DOCTYPE html>
 <html lang="es">
