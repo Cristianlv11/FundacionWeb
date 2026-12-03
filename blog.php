@@ -84,7 +84,7 @@
                         <a href="comedor-solidario">Comedor Solidario La Huesera y Santa Elena</a>
                         <a href="programas#cdt">CDT Móvil: Centro de Desarrollo de Talentos</a>
                         <a href="campana-navidad">Campaña de Navidad 2026</a>
-                        <a href="voluntariado">Dona tu Talento</a>
+                        <a href="dona-tu-talento">Dona tu Talento</a>
                         <a href="proyectos-activos">Ver todos los proyectos</a>
                     </div>
                 </div>

@@ -77,17 +77,27 @@ function ensure_projects_table(PDO $pdo): void
         $pdo->prepare("INSERT INTO projects (name, place, highlight, url, image, status, sort_order, cta) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
             ->execute(['Dona tu Talento', 'Santa Rosa de Cabal, Risaralda',
                 '¿Sabes música, arte, idiomas, deporte o un oficio? Regala unas horas y enséñale a los niños del CDT lo que sabes.',
-                'voluntariado', 'uploads/proyectos/dona-talento.jpg', 'en_curso', 3, 'Quiero donar mi talento']);
+                'dona-tu-talento', 'uploads/proyectos/dona-talento.jpg', 'en_curso', 3, 'Quiero donar mi talento']);
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_dona_talento_2026_12']);
     }
 
     $chk->execute(['proyectos_talento_video_2026_12']);
     if ((int)$chk->fetchColumn() === 0) {
         $vids = json_encode([
-            ['src' => 'uploads/videos/dona-talento-lidia.mp4', 'poster' => 'uploads/videos/dona-talento-lidia.jpg', 'title' => 'Lidia dona su talento: Taller Spa Facial'],
+            ['src' => 'uploads/videos/dona-talento-leidy.mp4', 'poster' => 'uploads/videos/dona-talento-leidy.jpg', 'title' => 'Leidy Daza dona su talento: Taller Spa Facial'],
         ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
-        $pdo->prepare("UPDATE projects SET videos = ? WHERE url = 'voluntariado' AND name = 'Dona tu Talento'")->execute([$vids]);
+        $pdo->prepare("UPDATE projects SET videos = ? WHERE name = 'Dona tu Talento'")->execute([$vids]);
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_talento_video_2026_12']);
+    }
+
+    // Dona tu Talento tiene página propia y el video es de Leidy Daza (antes se rotuló mal).
+    $chk->execute(['proyectos_dona_talento_pagina_2026_12']);
+    if ((int)$chk->fetchColumn() === 0) {
+        $vids = json_encode([
+            ['src' => 'uploads/videos/dona-talento-leidy.mp4', 'poster' => 'uploads/videos/dona-talento-leidy.jpg', 'title' => 'Leidy Daza dona su talento: Taller Spa Facial'],
+        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        $pdo->prepare("UPDATE projects SET url = 'dona-tu-talento', videos = ? WHERE name = 'Dona tu Talento'")->execute([$vids]);
+        $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_dona_talento_pagina_2026_12']);
     }
 
     // Fotos actuales de las tarjetas (sin desenfoque, decidido el 3/12/2026). Solo cambia las que siguen con una foto anterior.
