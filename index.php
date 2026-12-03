@@ -218,8 +218,8 @@
                     </div>
                 </div>
                 <div class="image-card organic-card card-green" style="padding: 0; overflow: hidden;">
-                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'apadrinar_card3_img', 'FOTOS BANNERS/MAMA CON ANGELICA  DEFINITIVA BANNER.png')) ?>" alt="Construye un Vínculo"
-                        loading="lazy" decoding="async" style="width: 100%; height: 200px; object-fit: cover;">
+                    <img src="FOTOS BANNERS/construye_vinculo_familia.jpg" alt="Construye un Vínculo"
+                        loading="lazy" decoding="async" style="width: 100%; height: 200px; object-fit: cover; object-position: center 18%;">
                     <div style="padding: 1rem 3rem 3.5rem 3rem;">
                         <h3 style="margin-top: 1rem;"><?= htmlspecialchars(get_site_content($pdo, 'apadrinar_card3_title', 'Construye un Vínculo')) ?></h3>
                         <p style="font-size: 0.95rem;"><?= htmlspecialchars(get_site_content($pdo, 'apadrinar_card3_desc', 'Sigue su proceso, recibe fotos y mantén contacto a través de cartas o mensajes.')) ?></p>
