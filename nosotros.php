@@ -143,7 +143,8 @@ require 'includes/db.php';
     <!-- Hero Section -->
     <section class="hero" style="height: 75vh; min-height: 550px;">
         <div class="carousel">
-            <div class="slide active"
+            <style>@media (max-width: 768px) { .nos-hero-cafe { background-position: 84% center !important; } }</style>
+            <div class="slide active nos-hero-cafe"
                 style="background-image: url('FOTOS BANNERS/quienes_somos_cafetal3.jpg'); background-position: 70% 35%;">
                 <div class="hero-overlay"></div>
                 <div class="hero-content container">
