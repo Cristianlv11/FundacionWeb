@@ -198,7 +198,7 @@
                 </div>
                 <div class="split-image">
                     <div class="organic-img-2">
-                        <img src="<?= htmlspecialchars(get_site_content($pdo, 'apad_intro_img', 'FOTOS BANNERS/MAMA CON ANGELICA  DEFINITIVA BANNER.png')) ?>" loading="lazy" decoding="async" alt="Niña sonriendo">
+                        <img src="FOTOS BANNERS/que_significa_apadrinar.jpg" loading="lazy" decoding="async" alt="Madre con dos bebés apadrinados">
                     </div>
                 </div>
             </div>

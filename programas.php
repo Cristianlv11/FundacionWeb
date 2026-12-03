@@ -1109,19 +1109,6 @@ try {
 
     <?php endif; ?>
 
-    <!-- Línea de Ayuda ADN (oculta por pedido el 3/12/2026: cambiar a true para mostrarla) -->
-    <?php $mostrar_linea = false; if ($mostrar_linea): ?>
-    <section id="linea" class="section text-center">
-        <div class="container" style="max-width: 800px;">
-            <i class="fas fa-headset" style="font-size: 3rem; color: var(--primary); margin-bottom: 1.5rem;"></i>
-            <h2>Línea de Ayuda ADN</h2>
-            <p style="font-size: 1.1rem; margin-top: 1rem;">Un proyecto a mediano plazo en Santa Rosa de Cabal que
-                ofrecerá un espacio de escucha y orientación espiritual comunitaria. Funcionará mediante una línea de
-                WhatsApp atendida por nuestro equipo y voluntarios, disponible para brindar acompañamiento, guía y apoyo
-                seguro a quienes más lo necesiten.</p>
-        </div>
-    </section>
-    <?php endif; ?>
 
     <?php include 'includes/footer.php'; ?>
     <script src="main.js?v=<?= @filemtime(__DIR__ . '/main.js') ?>"></script>
