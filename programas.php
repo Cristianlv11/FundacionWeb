@@ -293,7 +293,7 @@ try {
                     </ul>
                 </div>
                 <div class="split-image organic-img">
-                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_donde_img', 'FOTOS BANNERS/foto principal niños original tamaño mejorada luz.png')) ?>" loading="lazy" decoding="async" alt="Sede y regiones">
+                    <img src="FOTOS BANNERS/finca_guacas_atardecer.jpg" loading="lazy" decoding="async" alt="Finca de la Fundación en la vereda Guacas">
                 </div>
             </div>
         </div>
