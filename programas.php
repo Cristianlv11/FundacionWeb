@@ -317,7 +317,7 @@ try {
                     <p style="margin-top: 1.5rem;"><?= htmlspecialchars(get_site_content($pdo, 'prog_que_p2', 'Cada acción se guía por principios cristianos de amor, fe, esperanza y servicio, buscando sembrar valores, brindar oportunidades y fortalecer comunidades humanas y solidarias.')) ?></p>
                 </div>
                 <div class="split-image organic-img-2">
-                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_que_img', 'FOTOS BANNERS/CDT_talentos_completo_ninos.png')) ?>" loading="lazy" decoding="async" alt="Labor de la Fundación">
+                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_que_img', 'FOTOS BANNERS/CDT_talentos_completo_ninos.png')) ?>?v=3" loading="lazy" decoding="async" alt="Labor de la Fundación">
                 </div>
             </div>
         </div>
@@ -547,7 +547,7 @@ try {
                         <div class="cdt-slide">
                             <div class="cdt-slide-card">
                                 <div class="cdt-slide-img-box">
-                                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_cdt_img1', 'FOTOS BANNERS/CDT_ingles_clase_real.png')) ?>" loading="lazy" decoding="async" alt="Clases de Inglés" style="object-position: 85% center;">
+                                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_cdt_img1', 'FOTOS BANNERS/CDT_ingles_clase_real.png')) ?>?v=3" loading="lazy" decoding="async" alt="Clases de Inglés" style="object-position: 85% center;">
                                 </div>
                                 <div class="cdt-slide-caption">
                                     <span class="cdt-slide-tag"><i class="fas fa-language"></i> Idiomas</span>
@@ -575,7 +575,7 @@ try {
                         <div class="cdt-slide">
                             <div class="cdt-slide-card">
                                 <div class="cdt-slide-img-box">
-                                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_cdt_img3', 'FOTOS BANNERS/CDT_musica_nino_guitarra.png')) ?>" loading="lazy" decoding="async" alt="Clases de Música y Canto">
+                                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_cdt_img3', 'FOTOS BANNERS/CDT_musica_nino_guitarra.png')) ?>?v=3" loading="lazy" decoding="async" alt="Clases de Música y Canto">
                                 </div>
                                 <div class="cdt-slide-caption">
                                     <span class="cdt-slide-tag"><i class="fas fa-music"></i> Música y Ritmo</span>
@@ -589,7 +589,7 @@ try {
                         <div class="cdt-slide">
                             <div class="cdt-slide-card">
                                 <div class="cdt-slide-img-box">
-                                    <img src="FOTOS BANNERS/CDT_talentos_completo_ninos.png" loading="lazy" decoding="async" alt="Formación Integral CDT">
+                                    <img src="FOTOS BANNERS/CDT_talentos_completo_ninos.png?v=3" loading="lazy" decoding="async" alt="Formación Integral CDT">
                                 </div>
                                 <div class="cdt-slide-caption">
                                     <span class="cdt-slide-tag"><i class="fas fa-star"></i> Desarrollo Integral</span>

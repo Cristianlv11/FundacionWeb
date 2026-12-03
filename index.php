@@ -210,7 +210,7 @@
                     </div>
                 </div>
                 <div class="image-card organic-card card-orange" style="padding: 0; overflow: hidden;">
-                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'apadrinar_card2_img', 'FOTOS BANNERS/CDT_musica_nino_guitarra.png')) ?>" alt="Desarrollo de Talentos"
+                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'apadrinar_card2_img', 'FOTOS BANNERS/CDT_musica_nino_guitarra.png')) ?>?v=3" alt="Desarrollo de Talentos"
                         loading="lazy" decoding="async" style="width: 100%; height: 200px; object-fit: cover;">
                     <div style="padding: 1rem 3rem 3.5rem 3rem;">
                         <h3 style="margin-top: 1rem;"><?= htmlspecialchars(get_site_content($pdo, 'apadrinar_card2_title', 'Desarrollo de Talentos')) ?></h3>
