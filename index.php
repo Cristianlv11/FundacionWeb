@@ -154,7 +154,8 @@
                     </div>
                 </div>
             </div>
-            <div class="slide" style="background-image: url('FOTOS BANNERS/cdt_manos_ninos_de_dios.jpg'); background-position: center 62%;">
+            <style>@media (min-width: 769px) { .slide-cdt-manos .hero-content { padding-top: 150px; } }</style>
+            <div class="slide slide-cdt-manos" style="background-image: url('FOTOS BANNERS/cdt_manos_ninos_de_dios.jpg'); background-position: center 58%;">
                 <div class="hero-overlay"></div>
                 <div class="hero-content container">
                     <h2><?= htmlspecialchars(get_site_content($pdo, 'hero_slide2_title', 'Centro de Desarrollo de Talentos')) ?></h2>
