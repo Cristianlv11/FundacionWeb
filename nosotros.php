@@ -144,11 +144,11 @@ require 'includes/db.php';
     <section class="hero" style="height: 75vh; min-height: 550px;">
         <div class="carousel">
             <div class="slide active"
-                style="background-image: url('FOTOS BANNERS/quienes_somos_cafetal2.jpg'); background-position: center 35%;">
+                style="background-image: url('FOTOS BANNERS/quienes_somos_cafetal3.jpg'); background-position: 70% 35%;">
                 <div class="hero-overlay"></div>
                 <div class="hero-content container">
                     <h1 style="font-size: 4rem;"><?= htmlspecialchars(get_site_content($pdo, 'nos_hero_title', 'Quiénes Somos')) ?></h1>
-                    <p style="font-size: 1.5rem;"><?= htmlspecialchars(get_site_content($pdo, 'nos_hero_desc', 'Construyendo comunidades más humanas, unidas y llenas de oportunidades.')) ?></p>
+                    <p style="font-size: 1.5rem; max-width: 420px;"><?= htmlspecialchars(get_site_content($pdo, 'nos_hero_desc', 'Construyendo comunidades más humanas, unidas y llenas de oportunidades.')) ?></p>
                 </div>
             </div>
         </div>
