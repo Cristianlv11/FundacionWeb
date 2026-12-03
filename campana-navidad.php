@@ -6,13 +6,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Campaña de Navidad 2026 | Fundación ADN de Amor</title>
-    <meta name="description" content="Muy pronto: Campaña de Navidad 2026 de la Fundación ADN de Amor en Santa Rosa de Cabal. Escríbenos para ser de los primeros padrinos.">
+    <meta name="description" content="Campaña de Navidad 2026 de la Fundación ADN de Amor: regala una sonrisa y apadrina un regalo para un niño. Que ningún niño se quede sin su regalo.">
     <link rel="canonical" href="https://fundacionadndeamor.org/campana-navidad">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://fundacionadndeamor.org/campana-navidad">
     <meta property="og:title" content="Campaña de Navidad 2026 | Fundación ADN de Amor">
-    <meta property="og:description" content="Muy pronto: Campaña de Navidad 2026 de la Fundación ADN de Amor en Santa Rosa de Cabal. Escríbenos para ser de los primeros padrinos.">
-    <meta property="og:image" content="https://fundacionadndeamor.org/uploads/proyectos/navidad-card-v2.jpg">
+    <meta property="og:description" content="Campaña de Navidad 2026 de la Fundación ADN de Amor: regala una sonrisa y apadrina un regalo para un niño. Que ningún niño se quede sin su regalo.">
+    <meta property="og:image" content="https://fundacionadndeamor.org/uploads/videos/navidad-2026.jpg">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="LOGO%20Y%20VISUAL%20WEB%20BOTONES/logo%20ADN_de_Amor_color_cuadrado.png">
@@ -129,20 +129,33 @@
     <?php $pj_wa = 'https://wa.me/573162522445?text=Hola,%20quiero%20apadrinar%20la%20Campa%C3%B1a%20de%20Navidad%202026'; ?>
     <section class="pj-hero">
         <div class="container">
-            <div class="pj-badge" style="background: rgba(234, 88, 12, 0.1); color: #ea580c; border-color: rgba(234, 88, 12, 0.25);"><i class="fas fa-gift"></i> Próximamente</div>
-            <h1>Campaña de Navidad 2026</h1>
-            <p class="pj-sub">Estamos preparando la campaña para llevar alegría a los niños esta Navidad. Muy pronto te contamos todos los detalles.</p>
+            <div class="pj-badge"><i class="fas fa-gift"></i> Campaña de Navidad 2026</div>
+            <h1>Regala una sonrisa esta Navidad</h1>
+            <p class="pj-sub">Apadrina un regalo para un niño de la Fundación ADN de Amor. Que ningún niño se quede sin su regalo.</p>
             <div class="pj-actions">
-                <a href="<?= htmlspecialchars($pj_wa) ?>" class="btn btn-primary" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> Quiero ser padrino</a>
+                <a href="<?= htmlspecialchars($pj_wa) ?>" class="btn btn-primary" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> Quiero apadrinar un regalo</a>
                 <a href="proyectos-activos" class="btn btn-pj-outline"><i class="fas fa-arrow-left"></i> Ver todos los proyectos</a>
             </div>
         </div>
     </section>
 
     <section class="pj-section alt">
-        <div class="container pj-narrow pj-center">
-            <img src="uploads/proyectos/navidad-card-v2.jpg" alt="Navidad con la Fundación ADN de Amor" loading="lazy" decoding="async" style="width: 100%; border-radius: 22px; box-shadow: 0 20px 40px -18px rgba(0,16,62,0.35);">
-            <p style="margin-top: 1.8rem;">¿Quieres ser de los primeros padrinos? Escríbenos por WhatsApp y te avisamos apenas la campaña esté lista.</p>
+        <div class="container">
+            <div class="pj-media">
+                <div class="pj-video">
+                    <video controls playsinline preload="none" poster="uploads/videos/navidad-2026.jpg" width="720" height="1280">
+                        <source src="uploads/videos/navidad-2026.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div>
+                    <h2><i class="fas fa-gift"></i>Apadrina un regalo</h2>
+                    <p>Esta Navidad queremos que cada niño y niña de la Fundación ADN de Amor reciba un regalo y sienta que alguien pensó en él.</p>
+                    <p><strong>Que ningún niño se quede sin su regalo.</strong> Escríbenos por WhatsApp y te contamos cómo apadrinar el regalo de un niño.</p>
+                    <div class="pj-actions" style="justify-content: flex-start; margin-top: 1.4rem;">
+                        <a href="<?= htmlspecialchars($pj_wa) ?>" class="btn btn-primary" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp 316 252 2445</a>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 

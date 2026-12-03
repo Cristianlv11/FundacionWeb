@@ -100,6 +100,17 @@ function ensure_projects_table(PDO $pdo): void
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_dona_talento_pagina_2026_12']);
     }
 
+    // Campaña de Navidad 2026 lanzada: video, texto y estado «En curso».
+    $chk->execute(['proyectos_navidad_video_2026_12']);
+    if ((int)$chk->fetchColumn() === 0) {
+        $vids = json_encode([
+            ['src' => 'uploads/videos/navidad-2026.mp4', 'poster' => 'uploads/videos/navidad-2026.jpg', 'title' => 'Regala una sonrisa esta Navidad'],
+        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        $pdo->prepare("UPDATE projects SET videos = ?, status = 'en_curso', highlight = ?, cta = ? WHERE url = 'campana-navidad'")
+            ->execute([$vids, 'Regala una sonrisa: apadrina un regalo para un niño. Que ningún niño se quede sin su regalo.', 'Apadrinar un regalo']);
+        $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_navidad_video_2026_12']);
+    }
+
     // Fotos actuales de las tarjetas (sin desenfoque, decidido el 3/12/2026). Solo cambia las que siguen con una foto anterior.
     $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/navidad-card-v2.jpg' WHERE image IN ('FOTOS BANNERS/FOTO BANNER NAVIDADES SELECCION.png', 'uploads/proyectos/navidad-card.jpg')");
     $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/comedor-portada-v2.jpg' WHERE image IN ('uploads/proyectos/comedor-4106.jpg', 'uploads/proyectos/comedor-card.jpg', 'uploads/proyectos/comedor-portada.jpg')");
