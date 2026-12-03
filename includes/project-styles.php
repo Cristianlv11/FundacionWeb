@@ -24,7 +24,7 @@
     .pj-center { text-align: center; }
 
     /* Tarjetas de proyecto */
-    .pj-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .pj-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
     .pj-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 6px 18px -10px rgba(0, 16, 62, 0.15); transition: transform 0.25s ease, box-shadow 0.25s ease; }
     .pj-card:hover { transform: translateY(-5px); box-shadow: 0 18px 32px -14px rgba(0, 16, 62, 0.25); }
     .pj-card.is-done { opacity: 0.85; }
@@ -35,11 +35,11 @@
     .pj-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .pj-card.is-done .pj-card-img img { filter: grayscale(0.6); }
     .pj-status { position: absolute; top: 14px; right: 14px; color: #ffffff; font-weight: 800; font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase; padding: 6px 13px; border-radius: 30px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); }
-    .pj-card-body { padding: 1.5rem 1.5rem 1.7rem 1.5rem; display: flex; flex-direction: column; flex-grow: 1; }
-    .pj-card-body h3 { font-family: var(--font-heading); color: var(--secondary); font-size: 1.3rem; font-weight: 700; line-height: 1.3; margin: 0 0 0.5rem 0; }
+    .pj-card-body { padding: 1.2rem 1.15rem 1.3rem 1.15rem; display: flex; flex-direction: column; flex-grow: 1; }
+    .pj-card-body h3 { font-family: var(--font-heading); color: var(--secondary); font-size: 1.15rem; font-weight: 700; line-height: 1.3; margin: 0 0 0.5rem 0; }
     .pj-place { color: #64748b; font-size: 0.92rem; font-weight: 600; margin-bottom: 0.8rem; display: flex; gap: 0.45rem; align-items: center; }
     .pj-place i { color: var(--primary); }
-    .pj-highlight { color: var(--text-dark); font-size: 0.97rem; line-height: 1.55; margin: 0 0 1.4rem 0; }
+    .pj-highlight { color: var(--text-dark); font-size: 0.92rem; line-height: 1.55; margin: 0 0 1.4rem 0; }
     .pj-btn { margin-top: auto; display: flex; justify-content: center; align-items: center; gap: 0.5rem; background: var(--primary); color: #ffffff; border-radius: 12px; padding: 0.9rem; font-weight: 700; text-decoration: none; transition: background 0.2s, transform 0.2s; }
     .pj-btn:hover { background: #c92f3b; color: #ffffff; transform: translateY(-2px); }
     .pj-btn.is-muted { background: #e2e8f0; color: var(--secondary); }
@@ -91,8 +91,8 @@
     .pj-contact a.pj-wa:hover { transform: translateY(-2px); color: #ffffff; }
     .pj-credits { text-align: center; color: #94a3b8; font-size: 0.82rem; margin-top: 1.6rem; }
 
-    @media (max-width: 980px) {
-        .pj-grid { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 1100px) {
+        .pj-grid { grid-template-columns: repeat(2, 1fr); gap: 1.6rem; }
     }
     @media (max-width: 768px) {
         .pj-hero { padding: 115px 0 45px 0; }
