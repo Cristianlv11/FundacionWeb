@@ -216,7 +216,6 @@ try {
                         <a href="#cdt">Centro de Desarrollo de Talentos</a>
                         <a href="#esperanza">Programa Esperanza</a>
                         <a href="#choco">Misión Chocó</a>
-                        <a href="#eventos">Eventos: Charlas de los Jueves</a>
                         <a href="#linea">Línea de Ayuda ADN</a>
                         <a href="memorias">Memorias de Nuestra Labor</a>
                     </div>
@@ -231,6 +230,7 @@ try {
                         <a href="comedor-solidario">Comedor Solidario La Huesera y Santa Elena</a>
                         <a href="programas#cdt">CDT Móvil: Centro de Desarrollo de Talentos</a>
                         <a href="campana-navidad">Campaña de Navidad 2026</a>
+                        <a href="voluntariado">Dona tu Talento</a>
                         <a href="proyectos-activos">Ver todos los proyectos</a>
                     </div>
                 </div>
@@ -708,6 +708,8 @@ try {
         </div>
     </section>
 
+    <?php $mostrar_charlas = false; // Charlas de los Jueves ocultas desde el 3/12/2026; poner true para volver a mostrarlas
+    if ($mostrar_charlas): ?>
     <!-- Eventos: Charlas con Propósito de los Jueves -->
     <section id="eventos" class="section" style="background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);">
         <style>
@@ -1119,6 +1121,8 @@ try {
             </div>
         </div>
     </section>
+
+    <?php endif; ?>
 
     <!-- Línea de Ayuda ADN -->
     <section id="linea" class="section text-center">

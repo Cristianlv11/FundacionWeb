@@ -59,6 +59,19 @@ function ensure_projects_table(PDO $pdo): void
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_cdt_videos_2026_12']);
     }
 
+    // Texto del botón por proyecto (por defecto «Apadrinar») y proyecto «Dona tu Talento».
+    if (!in_array('cta', $cols, true)) {
+        $pdo->exec("ALTER TABLE projects ADD COLUMN cta VARCHAR(60) NULL");
+    }
+    $chk->execute(['proyectos_dona_talento_2026_12']);
+    if ((int)$chk->fetchColumn() === 0) {
+        $pdo->prepare("INSERT INTO projects (name, place, highlight, url, image, status, sort_order, cta) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
+            ->execute(['Dona tu Talento', 'Santa Rosa de Cabal, Risaralda',
+                '¿Sabes música, arte, idiomas, deporte o un oficio? Regala unas horas y enséñale a los niños del CDT lo que sabes.',
+                'voluntariado', 'FOTOS BANNERS/CDT_musica_nino_guitarra.png', 'en_curso', 3, 'Quiero donar mi talento']);
+        $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_dona_talento_2026_12']);
+    }
+
     // Fotos actuales de las tarjetas (sin desenfoque, decidido el 3/12/2026). Solo cambia las que siguen con una foto anterior.
     $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/navidad-card-v2.jpg' WHERE image IN ('FOTOS BANNERS/FOTO BANNER NAVIDADES SELECCION.png', 'uploads/proyectos/navidad-card.jpg')");
     $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/comedor-portada-v2.jpg' WHERE image IN ('uploads/proyectos/comedor-4106.jpg', 'uploads/proyectos/comedor-card.jpg', 'uploads/proyectos/comedor-portada.jpg')");
