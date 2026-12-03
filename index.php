@@ -155,7 +155,7 @@
                     </div>
                 </div>
             </div>
-            <div class="slide" style="background-image: url('<?= htmlspecialchars(get_site_content($pdo, 'hero_slide2_img', 'FOTOS BANNERS/CDT_arte_nina_pintura.png')) ?>?v=4');">
+            <div class="slide" style="background-image: url('FOTOS BANNERS/cdt_manos_ninos_de_dios.jpg'); background-position: center 62%;">
                 <div class="hero-overlay"></div>
                 <div class="hero-content container">
                     <h2><?= htmlspecialchars(get_site_content($pdo, 'hero_slide2_title', 'Centro de Desarrollo de Talentos')) ?></h2>
