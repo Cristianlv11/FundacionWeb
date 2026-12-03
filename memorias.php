@@ -252,7 +252,7 @@
                         
                         <div class="carousel-container" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.08); width: 100%;">
                             <img src="FOTOS BANNERS/CDT_ingles_clase_real.webp?v=4" alt="Clase de inglés" style="flex: 0 0 100%; width: 100%; height: 280px; object-fit: cover; scroll-snap-align: center;" loading="lazy" decoding="async">
-                            <img src="FOTOS BANNERS/CDT_arte_nina_pintura.webp?v=4" alt="Taller de arte y creatividad" style="flex: 0 0 100%; width: 100%; height: 280px; object-fit: cover; scroll-snap-align: center;" loading="lazy" decoding="async">
+                            <img src="FOTOS BANNERS/CDT_arte_crayolas.webp" alt="Taller de arte y creatividad" style="flex: 0 0 100%; width: 100%; height: 280px; object-fit: cover; scroll-snap-align: center;" loading="lazy" decoding="async">
                             <img src="FOTOS BANNERS/CDT_musica_nino_guitarra.webp?v=5" alt="Taller de música" style="flex: 0 0 100%; width: 100%; height: 280px; object-fit: cover; scroll-snap-align: center;" loading="lazy" decoding="async">
                             <img src="FOTOS BANNERS/CDT_talentos_completo_ninos.webp?v=4" alt="Desarrollo de Talentos" style="flex: 0 0 100%; width: 100%; height: 280px; object-fit: cover; scroll-snap-align: center;" loading="lazy" decoding="async">
                         </div>

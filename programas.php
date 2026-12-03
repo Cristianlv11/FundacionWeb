@@ -561,7 +561,7 @@ try {
                         <div class="cdt-slide">
                             <div class="cdt-slide-card">
                                 <div class="cdt-slide-img-box">
-                                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_cdt_img2', 'FOTOS BANNERS/CDT_arte_nina_pintura.png')) ?>?v=4" loading="lazy" decoding="async" alt="Clases de Arte y Pintura">
+                                    <img src="FOTOS BANNERS/CDT_arte_crayolas.png" style="object-position: 62% center;" loading="lazy" decoding="async" alt="Clases de Arte y Pintura">
                                 </div>
                                 <div class="cdt-slide-caption">
                                     <span class="cdt-slide-tag"><i class="fas fa-palette"></i> Arte y Creatividad</span>
