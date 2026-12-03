@@ -144,7 +144,7 @@ require 'includes/db.php';
     <section class="hero" style="height: 75vh; min-height: 550px;">
         <div class="carousel">
             <div class="slide active"
-                style="background-image: url('<?= htmlspecialchars(get_site_content($pdo, 'nos_hero_img', 'FOTOS BANNERS/MAMA CON ANGELICA  DEFINITIVA BANNER.png')) ?>'); background-position: center 25%;">
+                style="background-image: url('FOTOS BANNERS/quienes_somos_cafetal.jpg'); background-position: center 30%;">
                 <div class="hero-overlay"></div>
                 <div class="hero-content container">
                     <h1 style="font-size: 4rem;"><?= htmlspecialchars(get_site_content($pdo, 'nos_hero_title', 'Quiénes Somos')) ?></h1>
