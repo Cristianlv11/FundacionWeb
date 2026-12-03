@@ -589,7 +589,7 @@ try {
                         <div class="cdt-slide">
                             <div class="cdt-slide-card">
                                 <div class="cdt-slide-img-box">
-                                    <img src="FOTOS BANNERS/CDT_talentos_completo_ninos.png?v=4" loading="lazy" decoding="async" alt="Formación Integral CDT">
+                                    <img src="FOTOS BANNERS/CDT_valores_lorena.jpg" loading="lazy" decoding="async" alt="Lorena dando clase en el CDT">
                                 </div>
                                 <div class="cdt-slide-caption">
                                     <span class="cdt-slide-tag"><i class="fas fa-star"></i> Desarrollo Integral</span>
