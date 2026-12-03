@@ -29,7 +29,7 @@ function ensure_projects_table(PDO $pdo): void
             'uploads/proyectos/comedor-portada-v2.jpg', 'en_curso', 1]);
         $ins->execute(['Campaña de Navidad 2026', 'Santa Rosa de Cabal, Risaralda',
             'Muy pronto te contamos cómo llevar alegría a los niños esta Navidad', 'campana-navidad',
-            'uploads/proyectos/navidad-card-v2.jpg', 'proximamente', 2]);
+            'uploads/proyectos/navidad-portada.jpg', 'proximamente', 2]);
     }
 
     // Migración única: el Centro de Desarrollo de Talentos (CDT) también es un proyecto para apadrinar.
@@ -117,6 +117,12 @@ function ensure_projects_table(PDO $pdo): void
             ->execute(['La Huesera y Guacas (Santa Rosa de Cabal) · Gingarabá (Chocó)',
                 'Queremos bendecir a 25 niños de zonas vulnerables: que ninguno se quede sin su sorpresa de Navidad.']);
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_navidad_texto_2026_12']);
+    }
+
+    $chk->execute(['proyectos_navidad_portada_2026_12']);
+    if ((int)$chk->fetchColumn() === 0) {
+        $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/navidad-portada.jpg' WHERE url = 'campana-navidad'");
+        $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_navidad_portada_2026_12']);
     }
 
     // Fotos actuales de las tarjetas (sin desenfoque, decidido el 3/12/2026). Solo cambia las que siguen con una foto anterior.

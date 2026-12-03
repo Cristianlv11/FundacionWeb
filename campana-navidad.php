@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://fundacionadndeamor.org/campana-navidad">
     <meta property="og:title" content="Campaña de Navidad 2026 | Fundación ADN de Amor">
     <meta property="og:description" content="Campaña de Navidad 2026: queremos bendecir a 25 niños de La Huesera y Guacas (Santa Rosa de Cabal) y Gingarabá (Chocó). Apadrina un regalo, dona o comparte.">
-    <meta property="og:image" content="https://fundacionadndeamor.org/uploads/videos/navidad-2026.jpg">
+    <meta property="og:image" content="https://fundacionadndeamor.org/uploads/proyectos/navidad-portada.jpg">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="LOGO%20Y%20VISUAL%20WEB%20BOTONES/logo%20ADN_de_Amor_color_cuadrado.png">
