@@ -29,7 +29,7 @@ function ensure_projects_table(PDO $pdo): void
             'uploads/proyectos/comedor-4106.jpg', 'en_curso', 1]);
         $ins->execute(['Campaña de Navidad 2026', 'Santa Rosa de Cabal, Risaralda',
             'Muy pronto te contamos cómo llevar alegría a los niños esta Navidad', 'campana-navidad',
-            'FOTOS BANNERS/FOTO BANNER NAVIDADES SELECCION.png', 'proximamente', 2]);
+            'uploads/proyectos/navidad-card.jpg', 'proximamente', 2]);
     }
 
     // Migración única: el Centro de Desarrollo de Talentos (CDT) también es un proyecto para apadrinar.
@@ -43,6 +43,9 @@ function ensure_projects_table(PDO $pdo): void
                 'uploads/proyectos/cdt-clase.jpg', 'en_curso', 1]);
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_cdt_2026_12']);
     }
+
+    // Fotos con niños: usar la versión con las caras desenfocadas (solo si sigue la foto original).
+    $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/navidad-card.jpg' WHERE image = 'FOTOS BANNERS/FOTO BANNER NAVIDADES SELECCION.png'");
 }
 
 /** Proyectos ordenados: en curso y próximos primero; los finalizados siempre al final. */

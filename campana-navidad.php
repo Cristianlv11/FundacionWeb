@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://fundacionadndeamor.org/campana-navidad">
     <meta property="og:title" content="Campaña de Navidad 2026 | Fundación ADN de Amor">
     <meta property="og:description" content="Muy pronto: Campaña de Navidad 2026 de la Fundación ADN de Amor en Santa Rosa de Cabal. Escríbenos para ser de los primeros padrinos.">
-    <meta property="og:image" content="https://fundacionadndeamor.org/FOTOS%20BANNERS/FOTO%20BANNER%20NAVIDADES%20SELECCION.png">
+    <meta property="og:image" content="https://fundacionadndeamor.org/uploads/proyectos/navidad-card.jpg">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="LOGO%20Y%20VISUAL%20WEB%20BOTONES/logo%20ADN_de_Amor_color_cuadrado.png">
@@ -141,7 +141,7 @@
 
     <section class="pj-section alt">
         <div class="container pj-narrow pj-center">
-            <img src="FOTOS BANNERS/FOTO BANNER NAVIDADES SELECCION.png" alt="Navidad con la Fundación ADN de Amor" loading="lazy" decoding="async" style="width: 100%; border-radius: 22px; box-shadow: 0 20px 40px -18px rgba(0,16,62,0.35);">
+            <img src="uploads/proyectos/navidad-card.jpg" alt="Navidad con la Fundación ADN de Amor" loading="lazy" decoding="async" style="width: 100%; border-radius: 22px; box-shadow: 0 20px 40px -18px rgba(0,16,62,0.35);">
             <p style="margin-top: 1.8rem;">¿Quieres ser de los primeros padrinos? Escríbenos por WhatsApp y te avisamos apenas la campaña esté lista.</p>
         </div>
     </section>
