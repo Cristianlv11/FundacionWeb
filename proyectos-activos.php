@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://fundacionadndeamor.org/proyectos-activos">
     <meta property="og:title" content="Proyectos Activos: Apadrina un Proyecto | Fundación ADN de Amor">
     <meta property="og:description" content="Elige un proyecto de la Fundación ADN de Amor y conviértete en padrino: Comedor Solidario La Huesera y Santa Elena, Campaña de Navidad 2026 y más.">
-    <meta property="og:image" content="https://fundacionadndeamor.org/uploads/proyectos/comedor-portada.jpg">
+    <meta property="og:image" content="https://fundacionadndeamor.org/uploads/proyectos/comedor-portada-v2.jpg">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="LOGO%20Y%20VISUAL%20WEB%20BOTONES/logo%20ADN_de_Amor_color_cuadrado.png">

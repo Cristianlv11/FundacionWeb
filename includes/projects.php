@@ -26,10 +26,10 @@ function ensure_projects_table(PDO $pdo): void
         $ins = $pdo->prepare("INSERT INTO projects (name, place, highlight, url, image, status, sort_order) VALUES (?, ?, ?, ?, ?, ?, ?)");
         $ins->execute(['Comedor Solidario La Huesera y Santa Elena', 'Santa Rosa de Cabal, Risaralda',
             '52 personas · unos 20 niños · más de 30 adultos mayores', 'comedor-solidario',
-            'uploads/proyectos/comedor-portada.jpg', 'en_curso', 1]);
+            'uploads/proyectos/comedor-portada-v2.jpg', 'en_curso', 1]);
         $ins->execute(['Campaña de Navidad 2026', 'Santa Rosa de Cabal, Risaralda',
             'Muy pronto te contamos cómo llevar alegría a los niños esta Navidad', 'campana-navidad',
-            'uploads/proyectos/navidad-card.jpg', 'proximamente', 2]);
+            'uploads/proyectos/navidad-card-v2.jpg', 'proximamente', 2]);
     }
 
     // Migración única: el Centro de Desarrollo de Talentos (CDT) también es un proyecto para apadrinar.
@@ -40,13 +40,14 @@ function ensure_projects_table(PDO $pdo): void
         $pdo->prepare("INSERT INTO projects (name, place, highlight, url, image, status, sort_order) VALUES (?, ?, ?, ?, ?, ?, ?)")
             ->execute(['CDT Móvil: Centro de Desarrollo de Talentos', 'Zonas vulnerables de Santa Rosa de Cabal',
                 'Es móvil: llevamos las clases de inglés, arte, música y formación bíblica hasta los barrios más vulnerables, para niños de 6 a 16 años', 'programas#cdt',
-                'uploads/proyectos/cdt-clase.jpg', 'en_curso', 1]);
+                'uploads/proyectos/cdt-clase-v2.jpg', 'en_curso', 1]);
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_cdt_2026_12']);
     }
 
-    // Fotos con niños: usar la versión con las caras desenfocadas (solo si sigue la foto original).
-    $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/navidad-card.jpg' WHERE image = 'FOTOS BANNERS/FOTO BANNER NAVIDADES SELECCION.png'");
-    $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/comedor-portada.jpg' WHERE image IN ('uploads/proyectos/comedor-4106.jpg', 'uploads/proyectos/comedor-card.jpg')");
+    // Fotos actuales de las tarjetas (sin desenfoque, decidido el 3/12/2026). Solo cambia las que siguen con una foto anterior.
+    $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/navidad-card-v2.jpg' WHERE image IN ('FOTOS BANNERS/FOTO BANNER NAVIDADES SELECCION.png', 'uploads/proyectos/navidad-card.jpg')");
+    $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/comedor-portada-v2.jpg' WHERE image IN ('uploads/proyectos/comedor-4106.jpg', 'uploads/proyectos/comedor-card.jpg', 'uploads/proyectos/comedor-portada.jpg')");
+    $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/cdt-clase-v2.jpg' WHERE image = 'uploads/proyectos/cdt-clase.jpg'");
 }
 
 /** Proyectos ordenados: en curso y próximos primero; los finalizados siempre al final. */
