@@ -732,7 +732,6 @@ if (empty($products)) {
                         <a href="programas#cdt">Centro de Desarrollo de Talentos</a>
                         <a href="programas#esperanza">Programa Esperanza</a>
                         <a href="programas#choco">Misión Chocó</a>
-                        <a href="programas#linea">Línea de Ayuda ADN</a>
                     </div>
                 </div>
 

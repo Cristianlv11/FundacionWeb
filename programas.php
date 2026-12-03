@@ -216,7 +216,6 @@ try {
                         <a href="#cdt">Centro de Desarrollo de Talentos</a>
                         <a href="#esperanza">Programa Esperanza</a>
                         <a href="#choco">Misión Chocó</a>
-                        <a href="#linea">Línea de Ayuda ADN</a>
                     </div>
                 </div>
 
@@ -1110,7 +1109,8 @@ try {
 
     <?php endif; ?>
 
-    <!-- Línea de Ayuda ADN -->
+    <!-- Línea de Ayuda ADN (oculta por pedido el 3/12/2026: cambiar a true para mostrarla) -->
+    <?php $mostrar_linea = false; if ($mostrar_linea): ?>
     <section id="linea" class="section text-center">
         <div class="container" style="max-width: 800px;">
             <i class="fas fa-headset" style="font-size: 3rem; color: var(--primary); margin-bottom: 1.5rem;"></i>
@@ -1121,6 +1121,7 @@ try {
                 seguro a quienes más lo necesiten.</p>
         </div>
     </section>
+    <?php endif; ?>
 
     <?php include 'includes/footer.php'; ?>
     <script src="main.js?v=<?= @filemtime(__DIR__ . '/main.js') ?>"></script>
