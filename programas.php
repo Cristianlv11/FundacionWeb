@@ -575,7 +575,7 @@ try {
                         <div class="cdt-slide">
                             <div class="cdt-slide-card">
                                 <div class="cdt-slide-img-box">
-                                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_cdt_img3', 'FOTOS BANNERS/CDT_musica_nino_guitarra.png')) ?>?v=4" loading="lazy" decoding="async" alt="Clases de Música y Canto">
+                                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_cdt_img3', 'FOTOS BANNERS/CDT_musica_nino_guitarra.png')) ?>?v=5" loading="lazy" decoding="async" alt="Clases de Música y Canto">
                                 </div>
                                 <div class="cdt-slide-caption">
                                     <span class="cdt-slide-tag"><i class="fas fa-music"></i> Música y Ritmo</span>
