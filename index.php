@@ -155,7 +155,7 @@
                     </div>
                 </div>
             </div>
-            <div class="slide" style="background-image: url('<?= htmlspecialchars(get_site_content($pdo, 'hero_slide2_img', 'FOTOS BANNERS/CDT_arte_nina_pintura.png')) ?>');">
+            <div class="slide" style="background-image: url('<?= htmlspecialchars(get_site_content($pdo, 'hero_slide2_img', 'FOTOS BANNERS/CDT_arte_nina_pintura.png')) ?>?v=4');">
                 <div class="hero-overlay"></div>
                 <div class="hero-content container">
                     <h2><?= htmlspecialchars(get_site_content($pdo, 'hero_slide2_title', 'Centro de Desarrollo de Talentos')) ?></h2>
@@ -210,7 +210,7 @@
                     </div>
                 </div>
                 <div class="image-card organic-card card-orange" style="padding: 0; overflow: hidden;">
-                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'apadrinar_card2_img', 'FOTOS BANNERS/CDT_musica_nino_guitarra.png')) ?>?v=3" alt="Desarrollo de Talentos"
+                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'apadrinar_card2_img', 'FOTOS BANNERS/CDT_musica_nino_guitarra.png')) ?>?v=4" alt="Desarrollo de Talentos"
                         loading="lazy" decoding="async" style="width: 100%; height: 200px; object-fit: cover;">
                     <div style="padding: 1rem 3rem 3.5rem 3rem;">
                         <h3 style="margin-top: 1rem;"><?= htmlspecialchars(get_site_content($pdo, 'apadrinar_card2_title', 'Desarrollo de Talentos')) ?></h3>
@@ -341,7 +341,7 @@
         <div class="container">
             <div class="split-layout reverse">
                 <div class="split-image organic-img-2">
-                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'tienda_img', 'FOTOS BANNERS/tienda_solidaria.png')) ?>" alt="Productos de la Tienda Solidaria" loading="lazy" decoding="async">
+                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'tienda_img', 'FOTOS BANNERS/tienda_solidaria.png')) ?>?v=4" alt="Productos de la Tienda Solidaria" loading="lazy" decoding="async">
                 </div>
                 <div class="split-content">
                     <h2><?= htmlspecialchars(get_site_content($pdo, 'tienda_title', 'Tienda Solidaria')) ?></h2>
