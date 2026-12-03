@@ -143,9 +143,9 @@ require 'includes/db.php';
     <!-- Hero Section -->
     <section class="hero" style="height: 75vh; min-height: 550px;">
         <div class="carousel">
-            <style>@media (max-width: 768px) { .nos-hero-cafe { background-position: 84% center !important; } }</style>
+            <style>@media (max-width: 768px) { .nos-hero-cafe { background-position: 50% center !important; } } .nos-hero-cafe .hero-overlay { opacity: 0.6; }</style>
             <div class="slide active nos-hero-cafe"
-                style="background-image: url('FOTOS BANNERS/quienes_somos_cafetal3.jpg'); background-position: 70% 35%;">
+                style="background-image: url('FOTOS BANNERS/quienes_somos_cafetal3.jpg'); background-position: 70% 78%;">
                 <div class="hero-overlay"></div>
                 <div class="hero-content container">
                     <h1 style="font-size: 4rem;"><?= htmlspecialchars(get_site_content($pdo, 'nos_hero_title', 'Quiénes Somos')) ?></h1>
