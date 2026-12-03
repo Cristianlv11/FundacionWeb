@@ -160,8 +160,8 @@
                                 <p class="pj-highlight"><?= htmlspecialchars($p['highlight']) ?></p>
                             <?php endif; ?>
                             <?php $vids = project_videos($p); if ($vids): ?>
-                                <div class="pj-vids">
-                                    <span class="pj-vids-title"><i class="fas fa-circle-play"></i> Mira cómo son las clases</span>
+                                <div class="pj-vids<?= count($vids) === 1 ? ' is-single' : '' ?>">
+                                    <span class="pj-vids-title"><i class="fas fa-circle-play"></i> <?= count($vids) === 1 ? 'Míralo en video' : 'Mira cómo son las clases' ?></span>
                                     <div class="pj-vids-row">
                                         <?php foreach ($vids as $v): ?>
                                             <button type="button" class="pj-vid" data-src="<?= htmlspecialchars($v['src']) ?>" data-poster="<?= htmlspecialchars($v['poster'] ?? '') ?>" aria-label="Ver video: <?= htmlspecialchars($v['title'] ?? '') ?>">

@@ -44,6 +44,9 @@
     .pj-vids-title { display: block; font-size: 0.85rem; font-weight: 700; color: var(--secondary); margin-bottom: 0.55rem; }
     .pj-vids-title i { color: var(--primary); }
     .pj-vids-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+    .pj-vids.is-single .pj-vids-row { grid-template-columns: 1fr; }
+    .pj-vids.is-single .pj-vid { aspect-ratio: 16 / 9; }
+    .pj-vids.is-single .pj-vid img { object-position: center 30%; }
     .pj-vid { position: relative; aspect-ratio: 9 / 12; border: none; padding: 0; border-radius: 12px; overflow: hidden; background: #0b1020; cursor: pointer; }
     .pj-vid img { width: 100%; height: 100%; object-fit: cover; object-position: center 60%; display: block; transition: transform 0.4s ease; }
     .pj-vid:hover img { transform: scale(1.05); }

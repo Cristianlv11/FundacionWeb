@@ -59,6 +59,15 @@ function ensure_projects_table(PDO $pdo): void
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_cdt_videos_2026_12']);
     }
 
+    $chk->execute(['proyectos_comedor_video_2026_12']);
+    if ((int)$chk->fetchColumn() === 0) {
+        $vids = json_encode([
+            ['src' => 'uploads/videos/comedor-solidario.mp4', 'poster' => 'uploads/videos/comedor-solidario.jpg', 'title' => 'Comedor Solidario La Huesera y Santa Elena'],
+        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        $pdo->prepare("UPDATE projects SET videos = ? WHERE url = 'comedor-solidario'")->execute([$vids]);
+        $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_comedor_video_2026_12']);
+    }
+
     // Texto del botón por proyecto (por defecto «Apadrinar») y proyecto «Dona tu Talento».
     if (!in_array('cta', $cols, true)) {
         $pdo->exec("ALTER TABLE projects ADD COLUMN cta VARCHAR(60) NULL");
