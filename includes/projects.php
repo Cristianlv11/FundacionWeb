@@ -40,7 +40,7 @@ function ensure_projects_table(PDO $pdo): void
         $pdo->prepare("INSERT INTO projects (name, place, highlight, url, image, status, sort_order) VALUES (?, ?, ?, ?, ?, ?, ?)")
             ->execute(['CDT Móvil: Centro de Desarrollo de Talentos', 'Zonas vulnerables de Santa Rosa de Cabal',
                 'Es móvil: llevamos las clases de inglés, arte, música y formación bíblica hasta los barrios más vulnerables, para niños de 6 a 16 años', 'programas#cdt',
-                'uploads/proyectos/cdt-clase-v2.jpg', 'en_curso', 1]);
+                'uploads/proyectos/cdt-portada.jpg', 'en_curso', 1]);
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_cdt_2026_12']);
     }
 
@@ -123,6 +123,12 @@ function ensure_projects_table(PDO $pdo): void
     if ((int)$chk->fetchColumn() === 0) {
         $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/navidad-portada.jpg' WHERE url = 'campana-navidad'");
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_navidad_portada_2026_12']);
+    }
+
+    $chk->execute(['proyectos_cdt_portada_2026_12']);
+    if ((int)$chk->fetchColumn() === 0) {
+        $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/cdt-portada.jpg' WHERE url = 'programas#cdt'");
+        $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_cdt_portada_2026_12']);
     }
 
     // Fotos actuales de las tarjetas (sin desenfoque, decidido el 3/12/2026). Solo cambia las que siguen con una foto anterior.
