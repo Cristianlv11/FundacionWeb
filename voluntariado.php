@@ -225,28 +225,16 @@
 </head>
 <body>
 
-    <!-- Header Navigation -->
-    <header class="header">
-        <div class="header-container">
-            <a href="/" class="logo-link">
-                <img src="LOGO Y VISUAL WEB BOTONES/logo ADN_de_Amor_color_rectangulo.png" alt="Fundación ADN de Amor" class="logo-img">
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="/" class="logo">
+                <img src="LOGO Y VISUAL WEB BOTONES/logo ADN_de_Amor_color_rectangulo.png" alt="Fundación ADN de Amor Logo">
             </a>
-
-            <!-- Botón Hamburguesa Móvil -->
-            <button class="mobile-nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
-                <i class="fas fa-bars"></i>
-            </button>
-
-            <!-- Menú Principal -->
-            <nav class="main-nav">
-                <a href="/">
-                    <i class="fas fa-home nav-icon"></i>
-                    <span class="nav-text">Inicio</span>
-                </a>
-
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            <nav class="nav-links">
                 <div class="dropdown">
                     <button class="dropbtn">
-                        <i class="fas fa-users nav-icon"></i>
+                        <i class="fas fa-user-friends nav-icon"></i>
                         <span class="nav-text">Quiénes Somos <i class="fas fa-chevron-down dropdown-icon"></i></span>
                     </button>
                     <div class="dropdown-content">
@@ -255,7 +243,7 @@
                         <a href="nosotros#historia">Nuestra Historia</a>
                     </div>
                 </div>
-
+                
                 <div class="dropdown">
                     <button class="dropbtn">
                         <i class="fas fa-hands-holding nav-icon"></i>
@@ -306,13 +294,13 @@
                     <i class="fas fa-laptop-code nav-icon"></i>
                     <span class="nav-text">Servicios</span>
                 </a>
-
+                
                 <a href="blog" style="font-weight: 600; color: var(--text-dark); text-decoration: none;">
                     <i class="fas fa-newspaper nav-icon"></i>
                     <span class="nav-text">Blog</span>
                 </a>
-
-                <a href="/#contacto" class="btn btn-secondary">Contacto</a>
+                
+                <a href="#contacto-empresa" class="btn btn-primary">Contáctanos</a>
             </nav>
         </div>
     </header>
