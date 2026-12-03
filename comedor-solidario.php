@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://fundacionadndeamor.org/comedor-solidario">
     <meta property="og:title" content="Comedor Solidario La Huesera y Santa Elena | Fundación ADN de Amor">
     <meta property="og:description" content="Apoya el Comedor Solidario del sector La Huesera y Santa Elena, en Santa Rosa de Cabal. 52 personas, entre niños y adultos mayores, necesitan tu ayuda.">
-    <meta property="og:image" content="https://fundacionadndeamor.org/uploads/proyectos/comedor-card.jpg">
+    <meta property="og:image" content="https://fundacionadndeamor.org/uploads/proyectos/comedor-portada.jpg">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="LOGO%20Y%20VISUAL%20WEB%20BOTONES/logo%20ADN_de_Amor_color_cuadrado.png">
