@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://fundacionadndeamor.org/comedor-solidario">
     <meta property="og:title" content="Comedor Solidario La Huesera y Santa Elena | Fundación ADN de Amor">
     <meta property="og:description" content="Apoya el Comedor Solidario del sector La Huesera y Santa Elena, en Santa Rosa de Cabal. 52 personas, entre niños y adultos mayores, necesitan tu ayuda.">
-    <meta property="og:image" content="https://fundacionadndeamor.org/uploads/videos/comedor-solidario.jpg">
+    <meta property="og:image" content="https://fundacionadndeamor.org/uploads/proyectos/comedor-card.jpg">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="LOGO%20Y%20VISUAL%20WEB%20BOTONES/logo%20ADN_de_Amor_color_cuadrado.png">
@@ -129,7 +129,7 @@
     <?php
         // Plantilla de página de proyecto: copiar este archivo para un proyecto nuevo y cambiar los textos.
         $pj_wa = 'https://wa.me/573162522445?text=Hola,%20quiero%20ayudar%20al%20Comedor%20Solidario%20de%20La%20Huesera%20y%20Santa%20Elena';
-        $pj_gallery = ['comedor-4106.jpg', 'comedor-4118.jpg', 'comedor-4162.jpg', 'comedor-4155.jpg', 'comedor-4159.jpg', 'comedor-4124.jpg'];
+        $pj_gallery = ['comedor-g1.jpg', 'comedor-g2.jpg', 'comedor-g3.jpg', 'comedor-g4.jpg', 'comedor-g5.jpg', 'comedor-g6.jpg'];
     ?>
 
     <!-- 1. Título y subtítulo -->
