@@ -547,7 +547,7 @@ try {
                         <div class="cdt-slide">
                             <div class="cdt-slide-card">
                                 <div class="cdt-slide-img-box">
-                                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_cdt_img1', 'FOTOS BANNERS/CDT_ingles_clase_real.png')) ?>" loading="lazy" decoding="async" alt="Clases de Inglés">
+                                    <img src="<?= htmlspecialchars(get_site_content($pdo, 'prog_cdt_img1', 'FOTOS BANNERS/CDT_ingles_clase_real.png')) ?>" loading="lazy" decoding="async" alt="Clases de Inglés" style="object-position: 85% center;">
                                 </div>
                                 <div class="cdt-slide-caption">
                                     <span class="cdt-slide-tag"><i class="fas fa-language"></i> Idiomas</span>
@@ -613,19 +613,6 @@ try {
                             </div>
                         </div>
 
-                        <!-- Slide 6: Actividades en Finca Guacas -->
-                        <div class="cdt-slide">
-                            <div class="cdt-slide-card">
-                                <div class="cdt-slide-img-box">
-                                    <img src="FOTOS BANNERS/foto sandra guamos banner final mejor.png" loading="lazy" decoding="async" alt="Actividades al aire libre">
-                                </div>
-                                <div class="cdt-slide-caption">
-                                    <span class="cdt-slide-tag"><i class="fas fa-heart"></i> Aprendizaje Experiencial</span>
-                                    <h4>Actividades al Aire Libre en Guacas</h4>
-                                    <p>Entornos naturales protectores en Santa Rosa de Cabal donde se aprende viviendo experiencias significativas.</p>
-                                </div>
-                            </div>
-                        </div>
                     </div>
 
                     <!-- Botón Siguiente -->
