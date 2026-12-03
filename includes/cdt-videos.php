@@ -16,7 +16,7 @@ $cdt_videos_link = $cdt_videos_link ?? false;
             </style>
             <div class="cdt-videos-head">
                 <h3>Así son nuestras clases</h3>
-                <p>Mira cómo aprenden y crecen los niños del CDT en las clases de inglés y en la clase bíblica.</p>
+                <p>Nuestro CDT es <strong>móvil</strong>: no esperamos a que los niños lleguen, vamos nosotros a las zonas vulnerables. Mira cómo aprenden y crecen en las clases de inglés y en la clase bíblica.</p>
             </div>
             <div class="cdt-videos">
                 <article class="cdt-video-card">

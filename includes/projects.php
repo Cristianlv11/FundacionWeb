@@ -31,6 +31,18 @@ function ensure_projects_table(PDO $pdo): void
             'Muy pronto te contamos cómo llevar alegría a los niños esta Navidad', 'campana-navidad',
             'FOTOS BANNERS/FOTO BANNER NAVIDADES SELECCION.png', 'proximamente', 2]);
     }
+
+    // Migración única: el Centro de Desarrollo de Talentos (CDT) también es un proyecto para apadrinar.
+    $pdo->exec("CREATE TABLE IF NOT EXISTS site_migrations (name VARCHAR(100) PRIMARY KEY, applied_at DATETIME DEFAULT CURRENT_TIMESTAMP)");
+    $chk = $pdo->prepare("SELECT COUNT(*) FROM site_migrations WHERE name = ?");
+    $chk->execute(['proyectos_cdt_2026_12']);
+    if ((int)$chk->fetchColumn() === 0) {
+        $pdo->prepare("INSERT INTO projects (name, place, highlight, url, image, status, sort_order) VALUES (?, ?, ?, ?, ?, ?, ?)")
+            ->execute(['CDT Móvil: Centro de Desarrollo de Talentos', 'Zonas vulnerables de Santa Rosa de Cabal',
+                'Es móvil: llevamos las clases de inglés, arte, música y formación bíblica hasta los barrios más vulnerables, para niños de 6 a 16 años', 'programas#cdt',
+                'uploads/proyectos/cdt-clase.jpg', 'en_curso', 1]);
+        $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_cdt_2026_12']);
+    }
 }
 
 /** Proyectos ordenados: en curso y próximos primero; los finalizados siempre al final. */
