@@ -159,6 +159,20 @@
                             <?php if (!empty($p['highlight'])): ?>
                                 <p class="pj-highlight"><?= htmlspecialchars($p['highlight']) ?></p>
                             <?php endif; ?>
+                            <?php $vids = project_videos($p); if ($vids): ?>
+                                <div class="pj-vids">
+                                    <span class="pj-vids-title"><i class="fas fa-circle-play"></i> Mira cómo son las clases</span>
+                                    <div class="pj-vids-row">
+                                        <?php foreach ($vids as $v): ?>
+                                            <button type="button" class="pj-vid" data-src="<?= htmlspecialchars($v['src']) ?>" data-poster="<?= htmlspecialchars($v['poster'] ?? '') ?>" aria-label="Ver video: <?= htmlspecialchars($v['title'] ?? '') ?>">
+                                                <?php if (!empty($v['poster'])): ?><img src="<?= htmlspecialchars($v['poster']) ?>" alt="" loading="lazy" decoding="async"><?php endif; ?>
+                                                <span class="pj-vid-play"><i class="fas fa-play"></i></span>
+                                                <span class="pj-vid-label"><?= htmlspecialchars($v['title'] ?? '') ?></span>
+                                            </button>
+                                        <?php endforeach; ?>
+                                    </div>
+                                </div>
+                            <?php endif; ?>
                             <a href="<?= htmlspecialchars($url) ?>" class="pj-btn<?= $done ? ' is-muted' : '' ?>">
                                 <?php if ($done): ?><i class="fas fa-check"></i> Ver proyecto cumplido<?php else: ?><i class="fas fa-heart"></i> Apadrinar<?php endif; ?>
                             </a>
@@ -195,6 +209,28 @@
             </div>
         </div>
     </section>
+
+    <!-- Reproductor de videos de las tarjetas -->
+    <dialog class="pj-player" id="pjPlayer" aria-label="Video del proyecto">
+        <button type="button" class="pj-player-close" aria-label="Cerrar video"><i class="fas fa-times"></i></button>
+        <video controls playsinline preload="metadata"></video>
+    </dialog>
+    <script>
+        (() => {
+            const dlg = document.getElementById('pjPlayer');
+            const video = dlg.querySelector('video');
+            const close = () => { video.pause(); video.removeAttribute('src'); video.load(); dlg.close(); };
+            document.querySelectorAll('.pj-vid').forEach(btn => btn.addEventListener('click', () => {
+                video.poster = btn.dataset.poster || '';
+                video.src = btn.dataset.src;
+                dlg.showModal();
+                video.play().catch(() => {});
+            }));
+            dlg.querySelector('.pj-player-close').addEventListener('click', close);
+            dlg.addEventListener('click', e => { if (e.target === dlg) close(); });
+            dlg.addEventListener('cancel', e => { e.preventDefault(); close(); });
+        })();
+    </script>
 
     <?php include 'includes/footer.php'; ?>
 

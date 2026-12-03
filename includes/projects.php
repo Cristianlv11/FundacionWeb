@@ -44,6 +44,21 @@ function ensure_projects_table(PDO $pdo): void
         $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_cdt_2026_12']);
     }
 
+    // Videos por proyecto (JSON: [{src, poster, title}]). Se muestran como miniaturas en la tarjeta.
+    $cols = $pdo->query("SHOW COLUMNS FROM projects")->fetchAll(PDO::FETCH_COLUMN);
+    if (!in_array('videos', $cols, true)) {
+        $pdo->exec("ALTER TABLE projects ADD COLUMN videos TEXT NULL");
+    }
+    $chk->execute(['proyectos_cdt_videos_2026_12']);
+    if ((int)$chk->fetchColumn() === 0) {
+        $vids = json_encode([
+            ['src' => 'uploads/videos/cdt-clase-ingles.mp4', 'poster' => 'uploads/videos/cdt-clase-ingles.jpg', 'title' => 'Clases de Inglés'],
+            ['src' => 'uploads/videos/cdt-clase-biblica.mp4', 'poster' => 'uploads/videos/cdt-clase-biblica.jpg', 'title' => 'Clase Bíblica: Salmo 23'],
+        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        $pdo->prepare("UPDATE projects SET videos = ? WHERE url = 'programas#cdt'")->execute([$vids]);
+        $pdo->prepare("INSERT INTO site_migrations (name) VALUES (?)")->execute(['proyectos_cdt_videos_2026_12']);
+    }
+
     // Fotos actuales de las tarjetas (sin desenfoque, decidido el 3/12/2026). Solo cambia las que siguen con una foto anterior.
     $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/navidad-card-v2.jpg' WHERE image IN ('FOTOS BANNERS/FOTO BANNER NAVIDADES SELECCION.png', 'uploads/proyectos/navidad-card.jpg')");
     $pdo->exec("UPDATE projects SET image = 'uploads/proyectos/comedor-portada-v2.jpg' WHERE image IN ('uploads/proyectos/comedor-4106.jpg', 'uploads/proyectos/comedor-card.jpg', 'uploads/proyectos/comedor-portada.jpg')");
@@ -61,6 +76,13 @@ function get_projects(PDO $pdo): array
     } catch (Exception $e) {
         return [];
     }
+}
+
+/** Lista de videos de un proyecto (vacía si no tiene). */
+function project_videos(array $p): array
+{
+    $v = json_decode($p['videos'] ?? '', true);
+    return is_array($v) ? array_values(array_filter($v, fn($x) => !empty($x['src']))) : [];
 }
 
 function project_status(string $status): array

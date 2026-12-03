@@ -40,6 +40,21 @@
     .pj-btn { margin-top: auto; display: flex; justify-content: center; align-items: center; gap: 0.5rem; background: var(--primary); color: #ffffff; border-radius: 12px; padding: 0.9rem; font-weight: 700; text-decoration: none; transition: background 0.2s, transform 0.2s; }
     .pj-btn:hover { background: #c92f3b; color: #ffffff; transform: translateY(-2px); }
     .pj-btn.is-muted { background: #e2e8f0; color: var(--secondary); }
+    .pj-vids { margin: -0.4rem 0 1.3rem 0; }
+    .pj-vids-title { display: block; font-size: 0.85rem; font-weight: 700; color: var(--secondary); margin-bottom: 0.55rem; }
+    .pj-vids-title i { color: var(--primary); }
+    .pj-vids-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+    .pj-vid { position: relative; aspect-ratio: 9 / 12; border: none; padding: 0; border-radius: 12px; overflow: hidden; background: #0b1020; cursor: pointer; }
+    .pj-vid img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; display: block; transition: transform 0.4s ease; }
+    .pj-vid:hover img { transform: scale(1.05); }
+    .pj-vid-play { position: absolute; top: 42%; left: 50%; transform: translate(-50%, -50%); width: 46px; height: 46px; border-radius: 50%; background: rgba(230, 57, 70, 0.92); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1rem; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35); }
+    .pj-vid-play i { margin-left: 3px; }
+    .pj-vid-label { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.4rem 0.5rem 0.5rem 0.5rem; background: linear-gradient(transparent, rgba(0, 0, 0, 0.75)); color: #fff; font-size: 0.78rem; font-weight: 700; line-height: 1.25; text-align: center; }
+    .pj-vid:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+    .pj-player { border: none; padding: 0; background: transparent; max-width: min(420px, 92vw); width: 100%; overflow: visible; }
+    .pj-player::backdrop { background: rgba(0, 16, 62, 0.8); }
+    .pj-player video { width: 100%; max-height: 86vh; aspect-ratio: 9 / 16; background: #000; border-radius: 18px; display: block; }
+    .pj-player-close { position: absolute; top: -14px; right: -14px; width: 42px; height: 42px; border-radius: 50%; border: none; background: #fff; color: var(--secondary); font-size: 1.1rem; cursor: pointer; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3); z-index: 2; }
     .pj-done-title { font-family: var(--font-heading); color: #64748b; font-size: 1.4rem; margin: 3.5rem 0 1.5rem 0; text-align: center; }
 
     /* Cifras */
